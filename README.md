@@ -41,6 +41,13 @@ pip install gunicorn
 GUNICORN_CMD_ARGS="--bind=127.0.0.1:8082 --workers=3 --timeout 120" gunicorn inspector.wsgi:application
 ```
 
+Or:
+
+```shell
+pip install channels channels["daphne"]
+daphne -b 127.0.0.1 -p 8082 inspector.asgi:application
+```
+
 ## Description
 
 **This is not a chess "engine." It doesn't track or follow gameplay rules. It allows moving anything anywhere, at any time.**
